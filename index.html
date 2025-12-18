@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShiftFlow System | GOL Airlines</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gol: {
+                primary: 'var(--gol-primary, #FF6B35)',
+                dark: 'var(--gol-dark, #E85A2A)',
+                grayDark: '#3A3A3A',
+                grayLight: '#F5F5F5',
+                grayMedium: '#95A5A6',
+                white: '#FFFFFF',
+                black: '#000000'
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --gol-primary: #FF6B35;
+        --gol-dark: #E85A2A;
+      }
+      body { font-family: 'Inter', sans-serif; }
+      .transition-theme { transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "firebase/": "https://esm.sh/firebase@^12.7.0/",
+    "zustand": "https://esm.sh/zustand@^5.0.9",
+    "lucide-react": "https://esm.sh/lucide-react@^0.475.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-gol-grayLight text-gol-grayDark transition-theme">
+    <div id="root"></div>
+  </body>
+</html>

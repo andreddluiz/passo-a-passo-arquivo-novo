@@ -1,0 +1,7 @@
+{
+  "name": "ShiftFlow System - GOL Airlines",
+  "description": "An operational shift handover system for GOL Airlines to facilitate seamless communication and task management between ground and flight operations teams.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
